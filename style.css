@@ -1,0 +1,99 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(28, 28, 28);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.todoContainer{
+    max-width: 800px;
+    min-height: 800px;
+    margin: 150px auto;
+    background-color: rgb(36, 36, 36);
+    border-radius: 25px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.todoContainer__box{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid white;
+    flex-wrap: wrap;
+}
+.todoContainer__box>span:last-child{
+    margin-left: auto;
+}
+.todoContainer__input{
+    background-color: rgb(42, 42, 42);
+    border-radius: 20px;
+    border: 1px solid rgb(175, 175, 175);
+    padding: 10px;
+    color: white;
+}
+.todoContainer__input:placeholder{
+            color: rgb(255, 255, 255);
+}
+
+.todoContainer__btn{
+    background-color: rgb(42, 42, 42);
+    border-radius: 20px;
+    border: 1px solid rgb(175, 175, 175);
+    padding: 10px;
+    color: white;
+    box-shadow: 0 5px 0 black;
+
+}
+.todoContainer__text{
+    color: white;
+    font-size: 20px;
+}
+
+.todoContainer__list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.todoContainer__card{
+    background-color: rgb(42, 42, 42);
+    box-shadow: 0 0 15px rgba(2, 3, 2, 0.198);
+    border-radius: 20px;
+    border: 1px solid rgb(175, 175, 175);
+    padding: 15px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    max-width: 170px;
+    width: 100%;
+}
+.todoContainer__card--end{
+    background-color: rgb(82, 135, 82);
+    box-shadow: 0 0 15px rgba(113, 212, 113, 0.198);
+}
+.todoContainer__btn--end{
+    background-color: rgb(23, 115, 18);
+    box-shadow: 0 5px 0 rgb(22, 92, 26);
+        width: 100%;
+}
+.todoContainer__btn--del{
+        background-color: rgb(221, 31, 101);
+    box-shadow: 0 5px 0 rgb(74, 4, 22);
+        width: 100%;
+}
+.todoContainer__btn--edit{
+            background-color: rgb(21, 114, 168);
+    box-shadow: 0 5px 0 rgb(4, 32, 74);
+        width: 100%;
+}
+@media(max-width:750px){
+    .todoContainer__box>span:last-child{
+    margin-left: 0;
+}
+}
